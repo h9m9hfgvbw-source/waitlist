@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How it works, The Parsed Agendas Brief</title>
+<meta name="description" content="How The Parsed Agendas Brief turns Greenville County agenda PDFs into one list, with answers to common questions.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&amp;family=Source+Sans+3:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#top">Skip to the main content</a>
+<header class="top">
+  <div class="wrap">
+    <div class="brandrow">
+      <a class="brand" href="../"><b>Parsed Agendas</b><small>Greenville County, S.C.</small></a>
+      <button type="button" class="mouse" id="mouse" aria-label="Drummer mouse, one of the Mice on Main in downtown Greenville. Tap it for a drumroll." title="The drummer mouse, Main Street"><img src="../assets/img/drummer-mouse.png" alt="" width="34" height="50"></button>
+    </div>
+    <nav class="nav" aria-label="Main">
+      <a href="../sample/">Sample brief</a>
+      <a href="../pricing/">Pricing</a>
+      <a href="../how-it-works/" aria-current="page">How it works</a>
+    </nav>
+    <a class="btn" href="../#join">Reserve a spot</a>
+  </div>
+</header>
+<main id="top">
+  <section class="wrap sec" aria-labelledby="h-machine">
+    <h1 id="h-machine">Every line in the Brief links back to the county’s own agenda.</h1>
+    <p class="deck">The diagram below shows each step between the county’s PDF and your inbox. Drag to turn it, and tap any layer to see what it does.</p>
+    <div class="mach" id="mach">
+      <div class="mach-stage" id="mach-stage" role="img" aria-label="Diagram of the pipeline, with seven layers from the county PDF at the top to the Brief at the bottom">
+        <div class="rig" id="rig"></div>
+        <span class="hint" aria-hidden="true">Drag to turn the diagram.</span>
+      </div>
+      <div>
+        <div class="mach-ctl">
+          <label>Labels <button type="button" class="sw" id="mach-labels" aria-pressed="true" aria-label="Show labels"></button></label>
+          <button type="button" class="btn" id="mach-run">Run an agenda through</button>
+        </div>
+        <div class="mach-card" aria-live="polite">
+          <p class="k" id="mach-step"></p>
+          <h2 class="sr">Selected layer</h2>
+          <h3 id="mach-h"></h3>
+          <p class="does" id="mach-does"></p>
+          <p class="trust"><b>Why you can trust it</b><span id="mach-trust"></span></p>
+          <div class="navb"><button type="button" class="btn quiet" id="mach-prev">Up a layer</button><button type="button" class="btn quiet" id="mach-next">Down a layer</button></div>
+        </div>
+        <p class="mach-note">This is not legal or appraisal advice. Addresses appear as the county printed them.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec" aria-labelledby="h-seq" id="seq">
+    <h2 id="h-seq">Most projects in the county show up on a public agenda long before the graders arrive.</h2>
+    <p class="deck">A rezoning or a new plat goes through a public hearing first. The filing is public record, but it sits inside a meeting PDF that most people never open.</p>
+    <ol class="frames">
+      <li><figure><img src="../assets/img/woodside-filing.jpg" alt="Aerial photo around Woodside Avenue in Greenville, the site of rezoning CZ-2026-049" width="1000" height="666" loading="lazy"><figcaption><b>The filing</b><span>A rezoning or a new plat goes on the agenda. The Brief puts it in your inbox that week.</span></figcaption></figure></li>
+      <li><figure><img src="../assets/img/site-work-greer.jpg" alt="Aerial photo of a new subdivision beside a graded red-clay site near Greer" width="1000" height="666" loading="lazy"><figcaption><b>Site work</b><span>The red clay and the graders arrive. The deal is done, and now everyone can see it.</span></figcaption></figure></li>
+      <li><figure><img src="../assets/img/built-woodruff-rd.jpg" alt="Aerial photo of shops and parking along Woodruff Road at I-85 in Greenville" width="1000" height="666" loading="lazy"><figcaption><b>Built</b><span>Buildings and tenants fill the site. The agenda line was public the whole time.</span></figcaption></figure></li>
+    </ol>
+    <p class="credit">These aerial photos of Greenville County come from USDA NAIP and are in the public domain. The first shows the site of rezoning CZ-2026-049, and the other two are for illustration only.</p>
+  </section>
+
+  <section class="wrap sec" aria-labelledby="h-parcel" id="map">
+    <h2 id="h-parcel">Here is one of this year’s rezonings, shown where it sits.</h2>
+    <p class="deck">This request on Woodside Avenue in Greenville went before the Planning Commission on Sept. 23. The pin is approximate and was placed from the street address, so it is not a parcel boundary or a survey.</p>
+    <figure class="parcel">
+      <div class="pframe"><img src="../assets/img/woodside-aerial.jpg" alt="USDA aerial photo around Woodside Avenue in Greenville, with an approximate pin near the center" width="1500" height="1000" loading="lazy"><span class="pinmark" aria-hidden="true"><i></i><s></s></span></div>
+      <figcaption><b>CZ-2026-049, Woodside Avenue, Greenville</b><span>This rezoning was on the Planning Commission agenda for Sept. 23, 2026. <a href="https://www.greenvillecounty.org/apps/DirectoryListingGC/Details.aspx?d=PlanningAgendas&amp;f=D%3a%5cWebsites%5cGreenville_County%5cSharedFolders%5cPlanningAgendas%5cAgenda%5c2026+Agendas%5c09.+September+23%2c+2026+Agenda.pdf" target="_blank" rel="noopener">Read the county’s agenda PDF</a></span></figcaption>
+    </figure>
+    <p class="credit">Aerial imagery: USDA NAIP (public domain). Parsed Agendas is not affiliated with Greenville County.</p>
+  </section>
+
+  <section class="wrap sec" aria-labelledby="h-faq" id="faq">
+    <h2 id="h-faq">Here are answers to the questions people ask most.</h2>
+    <div class="faq">
+      <div><h3>What’s covered?</h3><p>The Brief covers Greenville County’s Planning Commission, Board of Zoning Appeals and Subdivision Advisory Committee. More boards are on our list. Founding members get each one as it’s added, at the same rate.</p></div>
+      <div><h3>When does the first issue go out?</h3><p>It goes out as soon as our listings pass accuracy checks against the county’s own agendas. We’ll email you first, and you won’t be charged until you choose to start.</p></div>
+      <div><h3>What does reserving commit me to?</h3><p>It commits you to nothing. It holds your place and the rate you picked, and you can say no when we email you.</p></div>
+      <div><h3>Is this from the county?</h3><p>No. Parsed Agendas is independent and not affiliated with Greenville County. Everything comes from the county’s public agendas, as printed.</p></div>
+      <div><h3>Is it legal or appraisal advice?</h3><p>No. It’s a record of public filings that saves you the reading. Check anything that matters against the county’s documents.</p></div>
+      <div><h3>Who’s behind it?</h3><p>Parsed Agendas is an independent publication founded by Timothy Sevilla here in the Upstate.</p></div>
+    </div>
+  </section>
+</main>
+
+<section class="close" aria-labelledby="h-close">
+  <div class="wrap">
+    <h2 id="h-close">Founding spots are limited to 20, and reserving one is free.</h2>
+    <p>Hold your place now. The $149 founding rate is yours if you decide to subscribe, and it stays the same for as long as you remain a member.</p>
+    <a class="btn" href="../?plan=founding#join">Reserve a founding spot</a>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <p>Published by Parsed Agendas, founded by Timothy Sevilla.</p>
+    <p>Everything in the Brief is taken from public Greenville County agendas as printed. Parsed Agendas is not affiliated with Greenville County, and nothing here is legal or appraisal advice.</p>
+    <p>Aerial photos: USDA NAIP (public domain).</p>
+    <p>You can write to us at <a href="mailto:hello@parsedagendas.com">hello@parsedagendas.com</a>.</p>
+    <nav aria-label="Legal"><a href="../terms/">Terms of Use</a><a href="../privacy/">Privacy Note</a></nav>
+  </div>
+</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>
