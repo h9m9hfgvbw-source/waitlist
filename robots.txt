@@ -1,4 +1,5 @@
-# Parsed Agendas: search engines welcome; AI crawlers and training bots are not.
+# Parsed Agendas: search engines welcome, including ChatGPT search (OAI-SearchBot) on these
+# public pages. GPTBot (AI training) stays blocked, along with the other AI crawlers listed below.
 # See /terms/ section 5.
 User-agent: GPTBot
 Disallow: /
@@ -7,7 +8,7 @@ User-agent: ChatGPT-User
 Disallow: /
 
 User-agent: OAI-SearchBot
-Disallow: /
+Allow: /
 
 User-agent: ClaudeBot
 Disallow: /
