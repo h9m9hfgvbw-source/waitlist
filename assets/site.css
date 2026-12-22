@@ -301,3 +301,13 @@ footer nav a{color:var(--ink);font-weight:600}
   .rig,.slab,.pkt,.mach-ctl .sw::after{transition:none}
   .spin{animation-duration:2s}
 }
+
+/* Terms of Use and Privacy Note (REDESIGN-1B follow-up): same look, narrower reading column. */
+.legal .wrap{max-width:760px}
+.legal{padding:36px 0 48px}
+.legal h1{margin:0;color:var(--pine)}
+.legal .updated{margin:8px 0 28px;color:var(--slate);font-size:.9rem}
+.legal h2{margin:30px 0 6px;color:var(--pine);font-size:1.25rem;line-height:1.3}
+.legal p,.legal li{color:var(--ink)}
+.legal ul{margin:6px 0 12px;padding-left:1.3em}
+.legal li{margin:0 0 6px}
